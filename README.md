@@ -47,5 +47,6 @@ Type 'exit' or 'quit' to close.
 > 5 - 12
 5 - 12 = negative seven
 > quit
+
 Goodbye!
 ```
